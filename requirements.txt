@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+streamlit
+poliastro
+sgp4
+astropy
+scipy
+pymoo         # optional for NSGA-II
+torch         # optional if you want to train / run generative model
+transformers  # optional, for NLG or transformer-based generator
+requests
+jinja2

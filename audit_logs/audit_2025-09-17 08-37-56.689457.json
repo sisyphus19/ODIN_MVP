@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-09-17 08:37:56.689457",
+  "candidate": {
+    "name": "gen_cand_4"
+  },
+  "dv": 3729.622713304789,
+  "time_h": 5.298240071939497,
+  "radiation": 0.028402252943010485,
+  "dv_pct": -0.40121735388927715,
+  "time_pct": -0.7387238149040578,
+  "rad_reduction_pct": -3.0409926363070383,
+  "rationale": "ODIN prioritized radiation safety, balancing \u0394v and time."
+}
